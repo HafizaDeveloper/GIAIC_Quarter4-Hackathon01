@@ -14,8 +14,8 @@ const config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "Mahnoor", // Usually your GitHub org/user name.
-  projectName: "physical-ai-humanoid-robotics-textbook", // Usually your repo name.
+  organizationName: "Mahnoor", 
+  projectName: "physical-ai-humanoid-robotics-textbook", 
   deploymentBranch: "gh-pages",
 
   onBrokenLinks: "throw",
